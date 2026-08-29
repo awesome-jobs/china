@@ -38,6 +38,8 @@ Awesome job China是一个由社区发起，社区维护，开源，免费，高
 
 我们接受但不限于以上技术架构选择。
 
+你也可以在 [openings.dev 搜索和筛选这个仓库的职位](https://openings.dev/communities/awesome-jobs/china)。每条结果都会链接回原始 issue，方便查看最新信息和申请方式。
+
 ### 如何发布招聘信息？
 
 请在对应仓库下提交Github Issue.
